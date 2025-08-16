@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect Four</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" role="application" aria-label="Connect Four game">
+    <div class="title">
+      <h1>Connect Four</h1>
+      <div class="controls">
+        <button id="newGameBtn" title="Start a new round (keep score)">New Round</button>
+        <button id="resetBtn" title="Reset everything (scores + board)">Reset All</button>
+        <button id="undoBtn" title="Undo last move">Undo</button>
+        <button id="themeBtn" title="Toggle light/dark theme">Toggle Theme</button>
+      </div>
+    </div>
+
+    <div class="status" id="status">Player <strong style="color: var(--p1)">Red</strong> to move.</div>
+
+    <div class="board-wrap">
+      <div id="board" class="board" aria-live="polite" aria-label="Game board 7 columns by 6 rows"></div>
+      <div class="legend">
+        <span><span class="dot p1"></span> Red</span>
+        <span><span class="dot p2"></span> Yellow</span>
+        <span class="scores">
+          <span class="badge" id="scoreP1">Red: 0</span>
+          <span class="badge" id="scoreP2">Yellow: 0</span>
+          <span class="badge" id="draws">Draws: 0</span>
+        </span>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
